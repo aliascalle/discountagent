@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T08:01:10+00:00",
+  "last_run": "2026-12-12T07:47:26+00:00",
   "items": {
     "nordicnest|https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46741-03|": {
       "source": "nordicnest",
@@ -7,15 +7,15 @@
       "title": "Köpenhamn kruka glaserad, Grön, Ø21 cm",
       "variant": "",
       "url": "https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46741-03",
-      "price": 960.0,
-      "regular_price": null,
+      "price": 861.0,
+      "regular_price": 960.0,
       "currency": "SEK",
       "available": true,
-      "on_sale": false,
+      "on_sale": true,
       "watch_id": "bergs-copenhagen-green-21",
       "watch_name": "Bergs Potter Copenhagen green 21 cm",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 720.0
     },
     "nordicnest|https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46741-04|": {
@@ -24,15 +24,15 @@
       "title": "Köpenhamn kruka glaserad, Gul, Ø21 cm",
       "variant": "",
       "url": "https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46741-04",
-      "price": 960.0,
-      "regular_price": null,
+      "price": 844.0,
+      "regular_price": 960.0,
       "currency": "SEK",
       "available": true,
-      "on_sale": false,
+      "on_sale": true,
       "watch_id": "bergs-copenhagen-yellow-21",
       "watch_name": "Bergs Potter Copenhagen yellow 21 cm",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 769.0
     },
     "nordicnest|https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46742-03|": {
@@ -41,15 +41,15 @@
       "title": "Köpenhamn kruka glaserad, Grön, Ø25 cm",
       "variant": "",
       "url": "https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46742-03",
-      "price": 1199.0,
-      "regular_price": 1200.0,
+      "price": 1295.0,
+      "regular_price": null,
       "currency": "SEK",
       "available": true,
-      "on_sale": true,
+      "on_sale": false,
       "watch_id": "bergs-copenhagen-green-25",
       "watch_name": "Bergs Potter Copenhagen green 25 cm",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 1199.0
     },
     "nordicnest|https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46742-04|": {
@@ -58,15 +58,15 @@
       "title": "Köpenhamn kruka glaserad, Gul, Ø25 cm",
       "variant": "",
       "url": "https://www.nordicnest.se/varumarken/bergs-potter/kopenhamn-kruka-glaserad-14-cm/?variantId=46742-04",
-      "price": 1199.0,
-      "regular_price": 1200.0,
+      "price": 1295.0,
+      "regular_price": null,
       "currency": "SEK",
       "available": true,
-      "on_sale": true,
+      "on_sale": false,
       "watch_id": "bergs-copenhagen-yellow-25",
       "watch_name": "Bergs Potter Copenhagen yellow 25 cm",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 900.0
     },
     "ps-shop|https://shop-ps.se/products/carbon-steel-frying-pan-32-cm-12-5?variant=37426310054064|": {
@@ -75,7 +75,7 @@
       "title": "Kolstålspanna 32cm",
       "variant": "",
       "url": "https://shop-ps.se/products/carbon-steel-frying-pan-32-cm-12-5?variant=37426310054064",
-      "price": 499.0,
+      "price": 599.0,
       "regular_price": 849.0,
       "currency": "SEK",
       "available": true,
@@ -83,7 +83,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 424.0
     },
     "ps-shop|https://shop-ps.se/products/chef-kolstalspanna-light-pro-26cm?variant=53942048063824|": {
@@ -100,7 +100,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 999.0
     },
     "ps-shop|https://shop-ps.se/products/kit-kolstalspanna-28-24-cm?variant=49358631633232|": {
@@ -117,7 +117,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 899.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna-24cm-pincett?variant=49717975351632|": {
@@ -134,7 +134,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 649.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna-26cm?variant=49151990530384|": {
@@ -151,7 +151,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 407.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna-28cm-pincett-pa-kopet?variant=51477787312464|": {
@@ -168,7 +168,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 1048.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna-28cm?variant=37679080571056|": {
@@ -185,7 +185,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 374.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna-pincett?variant=49769793356112|": {
@@ -202,7 +202,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 948.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna?variant=41049204424880|20cm": {
@@ -219,7 +219,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 549.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna?variant=41049204457648|24cm": {
@@ -236,7 +236,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 649.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna?variant=41049204490416|28cm": {
@@ -253,7 +253,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 749.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspanna?variant=41049204523184|32cm": {
@@ -270,7 +270,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 849.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspannor-20cm-32cm?variant=41324612845744|": {
@@ -287,7 +287,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 604.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspannor-kit-20cm-24cm?variant=41344278560944|": {
@@ -304,7 +304,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 549.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspannor-kit-24cm-28cm?variant=41344277282992|": {
@@ -321,7 +321,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 769.0
     },
     "ps-shop|https://shop-ps.se/products/kolstalspannor-kit-4-delars?variant=41344277971120|": {
@@ -338,7 +338,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 1375.0
     },
     "ps-shop|https://shop-ps.se/products/kopia-av-kolstalspanna-24?variant=39374965964976|": {
@@ -355,7 +355,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 259.0
     },
     "ps-shop|https://shop-ps.se/products/kopia-av-kolstalspanna-24cm?variant=39374968651952|": {
@@ -372,7 +372,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 274.0
     },
     "ps-shop|https://shop-ps.se/products/wokpanna-kolstal?variant=47215161901392|": {
@@ -389,7 +389,7 @@
       "watch_id": "ps-carbon-pan",
       "watch_name": "Professional Secrets carbon steel pan",
       "first_seen": "2026-11-22T04:51:09+00:00",
-      "last_seen": "2026-12-11T08:01:10+00:00",
+      "last_seen": "2026-12-12T07:47:26+00:00",
       "lowest_price": 424.0
     }
   },
@@ -428,23 +428,23 @@
           "url": "https://shop-ps.se"
         },
         "kolstålspanna #cm kampanj kolstålspanna #cm ordinarie pris # sek ordinarie pris # sek försäljningspris # sek kampanj": {
-          "text": "Kolstålspanna 32cm Kampanj Kolstålspanna 32cm Ordinarie pris 499 SEK Ordinarie pris 849 SEK Försäljningspris 499 SEK Kampanj",
+          "text": "Kolstålspanna 24cm Kampanj Kolstålspanna 24cm Ordinarie pris 259 SEK Ordinarie pris 649 SEK Försäljningspris 259 SEK Kampanj",
           "url": "https://shop-ps.se/collections/bastsaljare"
         },
         "kolstålspanna #cm ordinarie pris # sek ordinarie pris # sek försäljningspris # sek kampanj": {
-          "text": "Kolstålspanna 24cm Ordinarie pris 259 SEK Ordinarie pris 649 SEK Försäljningspris 259 SEK Kampanj",
+          "text": "Kolstålspanna 32cm Ordinarie pris 599 SEK Ordinarie pris 849 SEK Försäljningspris 599 SEK Kampanj",
           "url": "https://shop-ps.se/collections/bastsaljare"
         },
         "blandskål #,#l ordinarie pris # sek ordinarie pris # sek försäljningspris # sek kampanj": {
-          "text": "Blandskål 1,2l Ordinarie pris 199 SEK Ordinarie pris 279 SEK Försäljningspris 199 SEK Kampanj",
+          "text": "Blandskål 2,5l Ordinarie pris 269 SEK Ordinarie pris 349 SEK Försäljningspris 269 SEK Kampanj",
           "url": "https://shop-ps.se/collections/bastsaljare"
         },
         "kolstålspanna #cm kampanj": {
-          "text": "Kolstålspanna 24cm Kampanj",
+          "text": "Kolstålspanna 32cm Kampanj",
           "url": "https://shop-ps.se/collections/bastsaljare"
         },
         "blandskål #,#l kampanj": {
-          "text": "Blandskål 1,2l Kampanj",
+          "text": "Blandskål 2,5l Kampanj",
           "url": "https://shop-ps.se/collections/bastsaljare"
         },
         "lagerrensning sprid ljus undervinterkvällen halva priset på redan kampanjpriset ​använd koden \"vinterled\" så får du ytterligare 50% noll kr i driftskostnad": {
@@ -480,12 +480,12 @@
           "text": "- 29 % Bergs Potter Copenhagen Kruka Med Fat Mineral White, Ø25 cm 852 kr 1 200 kr I webblager",
           "url": "https://royaldesign.se/serier/bergs-potter-copenhagen"
         },
-        "- 26 % bergs potter copenhagen kruka med fat mineral white, ø# cm # kr # kr i webblager": {
-          "text": "- 26 % Bergs Potter Copenhagen Kruka Med Fat Mineral White, Ø21 cm 712 kr 960 kr I webblager",
-          "url": "https://royaldesign.se/serier/bergs-potter-copenhagen"
-        },
         "- 25 % bergs potter copenhagen kruka med fat mineral white, ø# cm # kr # kr i webblager": {
           "text": "- 25 % Bergs Potter Copenhagen Kruka Med Fat Mineral White, Ø14 cm 379 kr 505 kr I webblager",
+          "url": "https://royaldesign.se/serier/bergs-potter-copenhagen"
+        },
+        "- 26 % bergs potter copenhagen kruka med fat mineral white, ø# cm # kr # kr i webblager": {
+          "text": "- 26 % Bergs Potter Copenhagen Kruka Med Fat Mineral White, Ø21 cm 712 kr 960 kr I webblager",
           "url": "https://royaldesign.se/serier/bergs-potter-copenhagen"
         },
         "- 25 % bergs potter copenhagen kruka med fat sand stone, ø# cm # kr # # kr i webblager": {
